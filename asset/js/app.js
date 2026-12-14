@@ -7,7 +7,7 @@
 //    { name: "Nom", tracks: [ ... ] }
 // ════════════════════════════════════════════════════════
 
-const VERSION = 'v1.12.1';
+const VERSION = 'v1.12.3';
 
 const CATEGORIES = [
   {
@@ -468,6 +468,8 @@ const CATEGORIES = [
       { title: "The Luck You Got - The High Strung", url: "https://www.youtube.com/watch?v=b3KuMFXm2xk" },
       { title: "Price Tag - Jessie J ft. B.o.B", url: "https://www.youtube.com/watch?v=qMxX-QOV9tI" },
       { title: "Run The Show - Kat DeLuna ft. Busta Rhymes", url: "https://www.youtube.com/watch?v=fhsHOlliExk" },
+      { title: "Daft Punk - Veridis Quo", url: "https://www.youtube.com/watch?v=ySLc8gZ3oEc" },
+      { title: "AIR - Playground Love ", url: "https://www.youtube.com/watch?v=hFuu5wPFv1M" },
     ]
   },
   {

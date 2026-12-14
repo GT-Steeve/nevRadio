@@ -1,6 +1,6 @@
 # NevRadio
 
-**Version actuelle : v1.12.1** — [voir le site](https://gt-steeve.github.io/nevRadio/) · historique dans `patchNote.txt`
+**Version actuelle : v1.12.3** — [voir le site](https://gt-steeve.github.io/nevRadio/) · historique dans `patchNote.txt`
 
 Lecteur de musique interactif inspiré de l'esthétique Ren'Py (visual novel). Interface sombre à deux panneaux, support YouTube, SoundCloud et fichiers audio directs.
 
